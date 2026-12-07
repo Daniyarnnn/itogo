@@ -25,6 +25,13 @@ Android-приложение для небольшого магазина: пр�
 
 **Требования:** Android-смартфон с Google Chrome и интернет для синхронизации.
 
+## Установка на ПК (Windows / macOS)
+1. Откройте **[itogo-app.netlify.app](https://itogo-app.netlify.app)** в Google Chrome или Microsoft Edge
+2. Нажмите значок **«Установить приложение»** справа в адресной строке (или меню **⋮ → Установить «Итого»**)
+3. «Итого» появится в меню «Пуск» и откроется в отдельном окне, как обычная программа
+
+Можно пользоваться и прямо в браузере, без установки. Данные синхронизируются между телефоном и компьютером через один аккаунт.
+
 ## Технологии
 JavaScript · HTML/CSS · Progressive Web App (offline, service worker) · Firebase Authentication · Cloud Firestore (правила доступа по ролям) · Android Trusted Web Activity
 
